@@ -54,10 +54,11 @@ AICTE-Cyber-Security-Internship-Steganography
 ├── decryption.py
 ├── steganography.py
 ├── original_image.png
-├── encrypted_image.png
+├── stego_image.png
 ├── AICTE_Steganography_Project_Report.pptx
 ├── requirements.txt
 ├── LICENSE
+├── .gitignore
 └── README.md
 ```
 
@@ -87,7 +88,7 @@ pip install -r requirements.txt
 
 ## ▶️ How to Run
 
-### Encryption
+### Encode / Hide Message
 
 Run:
 
@@ -95,7 +96,7 @@ Run:
 python encryption.py
 ```
 
-### Decryption
+### Decode / Extract Message
 
 Run:
 
@@ -110,7 +111,7 @@ python decryption.py
 1. User provides a secret message.
 2. The message is converted into binary format.
 3. Binary data is embedded into image pixels.
-4. A modified image containing hidden data is generated.
+4. A stego image containing hidden data is generated.
 5. The hidden message can be extracted using the decoding process.
 
 ---
@@ -119,11 +120,25 @@ python decryption.py
 
 ### Original Image
 
-`original_image.png`
+```
+original_image.png
+```
 
-### Generated Image
+### Stego Image
 
-`encrypted_image.png`
+```
+stego_image.png
+```
+
+---
+
+## 📸 Demo
+
+(Add your project screenshot here)
+
+```
+screenshots/demo.png
+```
 
 ---
 
