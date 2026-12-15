@@ -19,9 +19,9 @@ def encode_message(img, msg, password):
                 else:
                     break
     
-    cv2.imwrite("encryptedImage.png", img)
+    cv2.imwrite("stego_image.png", img)
     print("Message encoded successfully.")
-    os.system("start encryptedImage.png")
+    os.system("start stego_image.png")
 
 if __name__ == "__main__":
     img = cv2.imread("original_image.png")
