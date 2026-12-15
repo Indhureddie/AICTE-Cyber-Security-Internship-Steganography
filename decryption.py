@@ -19,7 +19,7 @@ def decode_message(img, password):
         print("Incorrect password. Access denied.")
 
 if __name__ == "__main__":
-    img = cv2.imread("encryptedImage.png")
+    img = cv2.imread("stego_image.png")
     if img is None:
         raise FileNotFoundError("Image not found. Please provide the correct path.")
     
