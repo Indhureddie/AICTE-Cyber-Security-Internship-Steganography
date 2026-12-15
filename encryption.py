@@ -24,7 +24,7 @@ def encode_message(img, msg, password):
     os.system("start encryptedImage.png")
 
 if __name__ == "__main__":
-    img = cv2.imread("mypic.png")
+    img = cv2.imread("original_image.png")
     if img is None:
         raise FileNotFoundError("Image not found. Please provide the correct path.")
     
